@@ -1,0 +1,1 @@
+Please refer to the wiki on GitLab at [https://gitlab.com/mightymalakai33/micro-task/-/wikis/home](https://gitlab.com/mightymalakai33/micro-task/-/wikis/home)
